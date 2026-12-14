@@ -1,0 +1,21 @@
+{
+  "schema": "pbis-global-reference",
+  "version": 1,
+  "generatedAt": "2026-12-14T08:50:14+00:00",
+  "scope": "all-participating-schools",
+  "schools": 18,
+  "registered": 4911,
+  "completed": 4634,
+  "metrics": {
+    "bullying_self_completed": {
+      "count": 291,
+      "denominator": 4634,
+      "method": "self-among-completed-v1"
+    },
+    "bullying_two_total": {
+      "count": 851,
+      "denominator": 4911,
+      "method": "two-including-self-max15-peers-v1"
+    }
+  }
+}
